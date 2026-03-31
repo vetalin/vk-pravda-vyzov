@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Правда или Вызов",
+  "short_name": "Правда или Вызов",
+  "description": "Весёлая игра для компании — колесо рулетки с заданиями",
+  "version": "1.0.0",
+  "version_name": "1.0.0",
+  "icons": {
+    "120x120": "https://vk.com/images/apps/mimicry/256x256.png",
+    "180x180": "https://vk.com/images/apps/mimicry/360x360.png",
+    "240x240": "https://vk.com/images/apps/mimicry/512x512.png",
+    "360x360": "https://vk.com/images/apps/mimicry/720x720.png"
+  },
+  "categories": ["games", "entertainment"],
+  "start_url": "https://vk.com/app000000_000000",
+  "orientation": "portrait",
+  "platforms": ["mobile_ios", "mobile_android"],
+  "permissions": [
+    "VKWebAppGetUserInfo",
+    "VKWebAppShowStoryBox",
+    "VKWebAppShowWallPostBox",
+    "VKWebAppShowInviteBox",
+    "VKWebAppInit"
+  ],
+  "extra": {
+    "view": "embedded"
+  }
+}
